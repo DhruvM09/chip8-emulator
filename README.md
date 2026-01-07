@@ -1,7 +1,6 @@
 # Chip-8 Emulator (SDL3)
 
 ![License](https://img.shields.io/badge/license-MIT-blue.svg)
-![Standard](https://img.shields.io/badge/standard-C%2B%2B17-green.svg)
 ![SDL3](https://img.shields.io/badge/SDL-3.0-orange)
 
 A performant, CHIP-8 interpreter written in C using the **SDL3** library. This project implements the core instruction set of the CHIP-8 virtual machine, capable of running classic ROMs like Pong, Tetris, and Space Invaders.
